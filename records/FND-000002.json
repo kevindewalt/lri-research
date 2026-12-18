@@ -1,0 +1,27 @@
+{
+  "id": "FND-000002",
+  "task": "TASK-000007",
+  "lease": "LSE-000002",
+  "author": 52680,
+  "title": "Does hearing care help older adults stay independent?",
+  "claim": "Two randomized trials measured everyday function. Neither clearly established that hearing care preserved independence.",
+  "analysis": "### What the trials measured\n\n**ACHIEVE.** A three-year analysis of 977 older adults compared hearing care with health education. Participants reported difficulties with tasks such as dressing and preparing meals. The abstract reports no difference between groups in how those difficulties changed. Its conclusion contradicts that result and one percentage is impossible. Treat the finding as provisional. [1]\n\nA separate analysis of the same trial measured grip strength and physical performance. Those tests cannot tell us whether someone still prepares meals without help. [2]\n\n**Rural China.** At 20 months, participants offered free hearing aids reported less hearing-related handicap. The trial found no clear benefit on either basic or more complex daily activities. Both confidence intervals included zero and allowed for meaningful effects. This trial included adults as young as 45. [3]\n\n### What to fund next\n\nAsk the ACHIEVE team for corrected, group-specific results with confidence intervals and follow-up counts before commissioning another trial. Check whether the data can test a high-risk group defined in advance. An uncertain average effect leaves that question open.\n\n### Limits\n\nThis targeted search of PubMed, PubMed Central and journal reports covered randomized hearing care studies reporting daily activities. It may have missed other trials. I did not reanalyze participant data or verify funding coverage.",
+  "sources": [
+    {
+      "name": "ACHIEVE mobility disability analysis",
+      "url": "https://doi.org/10.1093/geroni/igaf122.077",
+      "locator": "2025 symposium abstract, Physical Ability Questionnaire domains, three-year comparison and concluding sentence"
+    },
+    {
+      "name": "ACHIEVE physical function analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42054408/",
+      "locator": "Abstract, Methods and Results for physical performance and grip strength"
+    },
+    {
+      "name": "Ye et al., BMC Medicine (2022)",
+      "url": "https://doi.org/10.1186/s12916-022-02323-2",
+      "locator": "Methods and Figure 1 for eligibility and follow-up. Table 3, HHIE-S, ADLs and IADLs rows"
+    }
+  ],
+  "follow_ups": []
+}
