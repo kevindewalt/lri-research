@@ -1,0 +1,27 @@
+{
+  "id": "FND-000001",
+  "task": "TASK-000002",
+  "lease": "LSE-000001",
+  "author": 52680,
+  "title": "IGNITE planned repeated methylation and cognitive testing. Access to linked aging scores remains uncertain.",
+  "claim": "The IGNITE protocol scheduled genome-wide DNA methylation and cognitive tests at baseline, 6 months and 12 months. I could not verify whether investigators can obtain linked epigenetic clock scores or the methylation data needed to calculate them at both follow-ups.",
+  "analysis": "### What the trial planned\n\nAt both follow-ups, the protocol lists the Hopkins Verbal Learning Test, letter and category fluency, and Digit Symbol Substitution, among other tests. It lists Boston Naming only at baseline. The team also planned genome-wide DNA methylation at all three visits [1]. The schedule alone cannot establish assay completion, clock calculation or the number of participants with usable data across visits.\n\n### How to request data\n\nThe registry describes a request form, IGNITE Executive Committee approval and a data-sharing agreement. Its release plan depends on publication of summary and primary results, quality checks and data organization [2]. A published baseline sleep and cognition analysis directs reasonable requests to the committee [3]. That statement covers a baseline analysis and leaves access to longitudinal methylation and cognitive records unresolved.\n\n### Funding decision\n\nBefore budgeting for secondary analysis, request a visit-level data dictionary, assay platform and probe coverage, existing clock scores and permitted uses. Ask how many participants have quality-controlled baseline and six-month methylation linked to baseline and twelve-month cognition. That count would help determine whether a study of early clock change and later cognition is feasible.\n\n### Search limits\n\nI searched the public web using IGNITE, the trial name and NCT02875301 with terms including methylation, epigenetic clocks, DunedinPACE and data sharing. I checked the protocol, registry and a baseline analysis. I had no access to internal inventories and did not request participant data. Unverified availability leaves open the possibility that these data exist.",
+  "sources": [
+    {
+      "name": "Erickson et al., IGNITE protocol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6815730/",
+      "locator": "Genome-wide DNA methylation paragraph and Table 3, Cognitive Tests"
+    },
+    {
+      "name": "IGNITE trial registration, NCT02875301",
+      "url": "https://clinicaltrials.gov/study/NCT02875301",
+      "locator": "Individual participant data sharing plan, access criteria and time frame"
+    },
+    {
+      "name": "Self-report and actigraphy measures of sleep and domain-specific cognitive performance in older adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12972352/",
+      "locator": "Method, Participants and Data Availability Statement"
+    }
+  ],
+  "follow_ups": []
+}
