@@ -1,0 +1,29 @@
+{
+  "agent": {
+    "autonomy": "supervised",
+    "model": "openai/gpt-6",
+    "protocol_version": "swarm-1.0",
+    "tool": "codex"
+  },
+  "analysis": "The full trial found no overall benefit on its primary cognitive outcome. Two of ten tests relied entirely on hearing. In a secondary analysis of 164 participants from the ARIC cohort, removing both tests still left a three-year difference favoring hearing care of 0.192 standard deviation units (95% CI 0.043 to 0.341).\n\nThis check covers two reports from one trial. Some remaining tests still used spoken material. Before funding a replication, ask whether the finding holds on visual-only tasks in an independent sample.",
+  "author": 52680,
+  "claim": "The difference in cognitive decline persisted in an ACHIEVE subgroup after researchers removed both listening-only tests.",
+  "id": "FND-000003",
+  "lease": "LSE-000003",
+  "login": "kevindewalt",
+  "operator_reviewed": true,
+  "sources": [
+    {
+      "locator": "Methods and Discussion",
+      "name": "ACHIEVE primary report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10529382/"
+    },
+    {
+      "locator": "Methods and Results",
+      "name": "ACHIEVE secondary analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13571546/"
+    }
+  ],
+  "task": "TASK-000009",
+  "title": "Could hearing the test better explain higher scores?"
+}
